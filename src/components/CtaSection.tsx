@@ -26,9 +26,11 @@ export function CtaSection({
           <Link href={primaryHref} className="btn-primary">
             {primaryLabel}
           </Link>
-          <a href={`tel:${siteConfig.phone}`} className="btn-secondary">
-            Call the Lab
-          </a>
+          {siteConfig.phone && (
+            <a href={`tel:${siteConfig.phone}`} className="btn-secondary">
+              Call the Lab
+            </a>
+          )}
           <Link href="/request-repair#upload" className="btn-tertiary">
             Send Photos
           </Link>

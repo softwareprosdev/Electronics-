@@ -128,7 +128,8 @@ export default async function InvoicePrintPage({
       )}
 
       <p className="mt-10 text-center text-xs text-lab-muted">
-        {siteConfig.name} &middot; {siteConfig.phoneDisplay} &middot; {siteConfig.email}
+        {siteConfig.name}
+        {siteConfig.phoneDisplay && <> &middot; {siteConfig.phoneDisplay}</>} &middot; {siteConfig.email}
       </p>
     </div>
   )

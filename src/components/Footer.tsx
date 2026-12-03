@@ -24,11 +24,13 @@ export function Footer() {
               Board-level diagnostics and component-level repair serving Harlingen to Mission and
               the Rio Grande Valley, with mail-in repair available nationwide.
             </p>
-            <p className="mt-4 text-sm text-lab-muted">
-              <a href={`tel:${siteConfig.phone}`} className="hover:text-lab-accent">
-                {siteConfig.phoneDisplay}
-              </a>
-            </p>
+            {siteConfig.phone && (
+              <p className="mt-4 text-sm text-lab-muted">
+                <a href={`tel:${siteConfig.phone}`} className="hover:text-lab-accent">
+                  {siteConfig.phoneDisplay}
+                </a>
+              </p>
+            )}
             <p className="text-sm text-lab-muted">
               <a href={`mailto:${siteConfig.email}`} className="hover:text-lab-accent">
                 {siteConfig.email}

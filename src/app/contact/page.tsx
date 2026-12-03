@@ -27,13 +27,15 @@ export default function ContactPage() {
           <div className="space-y-6">
             <div className="panel p-6">
               <h2 className="text-sm font-semibold uppercase tracking-wide text-lab-accent">
-                Phone &amp; Email
+                {siteConfig.phone ? <>Phone &amp; Email</> : 'Email'}
               </h2>
-              <p className="mt-3 text-sm text-lab-muted">
-                <a href={`tel:${siteConfig.phone}`} className="text-lab-text hover:text-lab-accent">
-                  {siteConfig.phoneDisplay}
-                </a>
-              </p>
+              {siteConfig.phone && (
+                <p className="mt-3 text-sm text-lab-muted">
+                  <a href={`tel:${siteConfig.phone}`} className="text-lab-text hover:text-lab-accent">
+                    {siteConfig.phoneDisplay}
+                  </a>
+                </p>
+              )}
               <p className="mt-1 text-sm text-lab-muted">
                 <a href={`mailto:${siteConfig.email}`} className="text-lab-text hover:text-lab-accent">
                   {siteConfig.email}

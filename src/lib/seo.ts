@@ -47,7 +47,7 @@ export function organizationJsonLd() {
     name: siteConfig.name,
     url: siteConfig.url,
     logo: absoluteUrl('/icon.svg'),
-    telephone: siteConfig.phone,
+    ...(siteConfig.phone ? { telephone: siteConfig.phone } : {}),
     email: siteConfig.email,
     address: {
       '@type': 'PostalAddress',
@@ -78,7 +78,7 @@ export function localBusinessJsonLd() {
     '@type': 'ElectronicsStore',
     name: siteConfig.name,
     url: siteConfig.url,
-    telephone: siteConfig.phone,
+    ...(siteConfig.phone ? { telephone: siteConfig.phone } : {}),
     email: siteConfig.email,
     address: {
       '@type': 'PostalAddress',

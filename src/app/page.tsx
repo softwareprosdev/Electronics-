@@ -47,9 +47,11 @@ export default function HomePage() {
               <Link href="/request-repair" className="btn-primary">
                 Request a Diagnostic
               </Link>
-              <a href={`tel:${siteConfig.phone}`} className="btn-secondary">
-                Talk to a Technician
-              </a>
+              {siteConfig.phone && (
+                <a href={`tel:${siteConfig.phone}`} className="btn-secondary">
+                  Talk to a Technician
+                </a>
+              )}
             </div>
             <p className="mt-6 text-xs uppercase tracking-wide text-lab-muted">
               Serving Harlingen &bull; Rio Grande Valley &bull; South Texas &bull; Mail-In Repairs

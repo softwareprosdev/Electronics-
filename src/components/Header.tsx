@@ -40,12 +40,14 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a
-            href={`tel:${siteConfig.phone}`}
-            className="hidden text-sm font-semibold text-lab-text hover:text-lab-accent md:block"
-          >
-            {siteConfig.phoneDisplay}
-          </a>
+          {siteConfig.phone && (
+            <a
+              href={`tel:${siteConfig.phone}`}
+              className="hidden text-sm font-semibold text-lab-text hover:text-lab-accent md:block"
+            >
+              {siteConfig.phoneDisplay}
+            </a>
+          )}
           <Link href="/request-repair" className="btn-primary hidden sm:inline-flex">
             Request a Diagnostic
           </Link>

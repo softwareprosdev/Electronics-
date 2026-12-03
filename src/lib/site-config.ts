@@ -3,8 +3,10 @@ export const siteConfig = {
   shortName: 'TraceWorks Lab',
   legalName: 'TraceWorks Lab — Firmware-Level Electronics Repairs',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
-  phone: process.env.NEXT_PUBLIC_BUSINESS_PHONE || '+19563921440',
-  phoneDisplay: process.env.NEXT_PUBLIC_BUSINESS_PHONE_DISPLAY || '(956) 392-1440',
+  // No public phone number for now (founder directive 2026-12-03: remove any).
+  // Phone UI renders only when a business number is set via env.
+  phone: process.env.NEXT_PUBLIC_BUSINESS_PHONE || '',
+  phoneDisplay: process.env.NEXT_PUBLIC_BUSINESS_PHONE_DISPLAY || '',
   email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || 'info@traceworkslab.com',
   repairEmail: process.env.REPAIR_NOTIFY_EMAIL || 'repairs@traceworkslab.com',
   // Where internal "you have a new lead" notifications actually get sent —

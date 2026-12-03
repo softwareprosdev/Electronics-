@@ -21,7 +21,7 @@ const SKIP_SUBJECT_PATTERNS = [
   /returned mail/i,
 ]
 
-const ACK_TEXT = `Thanks for reaching out to ${siteConfig.name}. This confirms we received your message, and a technician will follow up shortly. If this is time-sensitive, you can reach us directly at ${siteConfig.phoneDisplay}.`
+const ACK_TEXT = `Thanks for reaching out to ${siteConfig.name}. This confirms we received your message, and a technician will follow up shortly.${siteConfig.phoneDisplay ? ` If this is time-sensitive, you can reach us directly at ${siteConfig.phoneDisplay}.` : ''}`
 
 // Never auto-reply to our own domain. Form notifications are sent from
 // noreply@ to info@/repairs@, which would otherwise trigger an
